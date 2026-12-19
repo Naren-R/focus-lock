@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Focuslock</string>
+    <string name="overlay_badge">FOCUS LOCK ACTIVE</string>
+    <string name="overlay_title">Stay Focused</string>
+    <string name="overlay_remaining_label">TIME REMAINING</string>
+    <string name="overlay_subtitle">Only Phone, Messages, WhatsApp &amp; Gemini are allowed until your session ends.</string>
+    <string name="overlay_go_home">Return Home</string>
+</resources>
